@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "VPN Client",
+    "slug": "vpn-client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "vpnclient",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1220"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vpnclient.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b1220"
+      },
+      "package": "com.vpnclient.app"
+    },
+    "extra": {
+      "apiUrl": "http://localhost:3000",
+      "googleWebClientId": "YOUR_FIREBASE_WEB_CLIENT_ID.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    },
+    "plugins": [
+      "expo-dev-client",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.REPLACE_ME"
+        }
+      ]
+    ]
+  }
+}
